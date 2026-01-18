@@ -1,0 +1,7 @@
+{
+  "name": "Copy of SkyAI - Intelligent Weather Insights",
+  "description": "A sophisticated AI-powered weather application that provides real-time updates, hyper-local forecasts, and personalized activity recommendations using Gemini's advanced reasoning and Google Search grounding.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
